@@ -1,0 +1,49 @@
+[project]
+name = "autokb"
+version = "0.1.0"
+description = "AutoKB - Automated Knowledge Base Construction with Three-Layer AI Bootstrapping"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+    {name = "AutoKB Team"}
+]
+keywords = ["knowledge-base", "rag", "langchain", "langgraph", "multimodal"]
+
+dependencies = [
+    "langchain>=0.3,<1.0",
+    "langchain-openai>=0.3,<1.0",
+    "langchain-community>=0.3,<1.0",
+    "langgraph>=0.4,<2.0",
+    "langchain-chroma>=0.2,<1.0",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "python-dotenv>=1.0",
+    "rich>=13.0",
+    "httpx>=0.27",
+    "pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+autokb = "autokb.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["autokb"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
