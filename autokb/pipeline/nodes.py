@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 from rich.console import Console
 from rich.progress import Progress
@@ -20,7 +21,29 @@ from autokb.parser.markdown_parser import (
 )
 from autokb.pipeline.state import PipelineState
 
+if TYPE_CHECKING:
+    from autokb.checkpoint.manager import CheckpointManager
+
 console = Console()
+
+# Module-level checkpoint context (set before pipeline runs)
+_checkpoint_manager: CheckpointManager | None = None
+_checkpoint_id: str | None = None
+
+
+def set_checkpoint_context(
+    manager: CheckpointManager | None, checkpoint_id: str | None
+) -> None:
+    """Set the checkpoint manager and ID for this pipeline run."""
+    global _checkpoint_manager, _checkpoint_id
+    _checkpoint_manager = manager
+    _checkpoint_id = checkpoint_id
+
+
+def _save_checkpoint(state: dict, node_name: str, image_id: str | None = None) -> None:
+    """Save a checkpoint if a manager is configured."""
+    if _checkpoint_manager and _checkpoint_id:
+        _checkpoint_manager.save(_checkpoint_id, state, node_name, image_id=image_id)
 
 
 def node_load_markdown(state: PipelineState) -> dict:
@@ -56,12 +79,21 @@ def node_generate_strategies(state: PipelineState) -> dict:
     if not images:
         return {"strategies": {}, "errors": []}
 
-    strategies = {}
-    generator = StrategyGenerator()
+    existing_strategies: dict = state.get("strategies", {})
+    strategies = dict(existing_strategies)
+    generator = None  # Lazy-init only if needed
 
     console.print("\n[bold cyan]=== Layer 1: Strategy Generation ===[/bold cyan]")
 
     for img in images:
+        # Idempotent: skip already-processed images
+        if img.image_id in strategies:
+            console.print(f"  [dim]Skipping {img.image_id} (already processed)[/dim]")
+            continue
+
+        if generator is None:
+            generator = StrategyGenerator()
+
         try:
             context = f"{img.context_before}\n{img.context_after}".strip()
             image_source = img.local_path or img.url
@@ -100,6 +132,11 @@ def node_generate_strategies(state: PipelineState) -> dict:
                 custom_prompt="请客观描述这张图片的所有可见内容，包括文字、图形、数据等。不确定的标注[不确定]。",
             )
 
+        # Per-image checkpoint save
+        current_state = dict(state)
+        current_state["strategies"] = strategies
+        _save_checkpoint(current_state, "generate_strategies", image_id=img.image_id)
+
     return {"strategies": strategies}
 
 
@@ -121,21 +158,27 @@ def _describe_with_model(state: PipelineState, slot: str) -> dict:
 
     console.print(f"\n[bold cyan]=== Layer 2: {slot} Description ===[/bold cyan]")
 
-    generator = DescriptionGenerator()
-    available_models = list(generator._models.keys())
-
-    if not available_models:
-        return {"descriptions": {}, "errors": ["No models configured"]}
-
-    # Pick model based on slot
-    model_idx = 0 if slot == "model_a" else min(1, len(available_models) - 1)
-    model_name = available_models[model_idx]
-
     descriptions = dict(existing_descriptions)
+    generator = None
+    model_name = None
 
     for img in images:
         strategy = strategies.get(img.image_id)
         if not strategy:
+            continue
+
+        # Lazy-init generator on first unprocessed image
+        if generator is None:
+            generator = DescriptionGenerator()
+            available_models = list(generator._models.keys())
+            if not available_models:
+                return {"descriptions": {}, "errors": ["No models configured"]}
+            model_idx = 0 if slot == "model_a" else min(1, len(available_models) - 1)
+            model_name = available_models[model_idx]
+
+        # Idempotent: skip if this model already described this image
+        if img.image_id in descriptions and model_name in descriptions[img.image_id]:
+            console.print(f"  [dim]Skipping {img.image_id} ({model_name}): already processed[/dim]")
             continue
 
         try:
@@ -155,6 +198,11 @@ def _describe_with_model(state: PipelineState, slot: str) -> dict:
             if img.image_id not in descriptions:
                 descriptions[img.image_id] = {}
 
+        # Per-image checkpoint save
+        current_state = dict(state)
+        current_state["descriptions"] = descriptions
+        _save_checkpoint(current_state, f"describe_{slot}", image_id=img.image_id)
+
     return {"descriptions": descriptions}
 
 
@@ -163,17 +211,25 @@ def node_arbitrate(state: PipelineState) -> dict:
     images: list[ImageInfo] = state.get("images", [])
     strategies = state.get("strategies", {})
     descriptions: dict = state.get("descriptions", {})
+    existing_arbitration: dict = state.get("arbitration_results", {})
 
     console.print("\n[bold cyan]=== Layer 3: Arbitration ===[/bold cyan]")
 
-    arbitration_results = {}
-    processed_images = []
-    failed_images = []
-    needs_review = []
-
-    arbitrator = Arbitrator()
+    arbitration_results = dict(existing_arbitration)
+    processed_images = list(state.get("processed_images", []))
+    failed_images = list(state.get("failed_images", []))
+    needs_review = list(state.get("needs_review_images", []))
+    arbitrator = None  # Lazy-init only if needed
 
     for img in images:
+        # Idempotent: skip already-arbitrated images
+        if img.image_id in arbitration_results:
+            console.print(f"  [dim]Skipping {img.image_id}: already arbitrated[/dim]")
+            continue
+
+        if arbitrator is None:
+            arbitrator = Arbitrator()
+
         img_descriptions = descriptions.get(img.image_id, {})
         strategy = strategies.get(img.image_id)
 
@@ -204,6 +260,14 @@ def node_arbitrate(state: PipelineState) -> dict:
         except Exception as e:
             console.print(f"  [red]✗[/red] {img.image_id}: {e}")
             failed_images.append(img.image_id)
+
+        # Per-image checkpoint save
+        current_state = dict(state)
+        current_state["arbitration_results"] = arbitration_results
+        current_state["processed_images"] = processed_images
+        current_state["failed_images"] = failed_images
+        current_state["needs_review_images"] = needs_review
+        _save_checkpoint(current_state, "arbitrate", image_id=img.image_id)
 
     return {
         "arbitration_results": arbitration_results,

@@ -21,6 +21,7 @@ build/
 
 # Data
 data/db/
+data/checkpoints/
 *.pyc
 
 # Test

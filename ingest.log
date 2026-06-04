@@ -1,0 +1,482 @@
+Processing: data/input/Meta分析导论_李国春2013译.pdf_by_PaddleOCR-VL-1.6.md
+============================================================
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/langgraph/cache/base/__init__.py:8: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+Loaded markdown: Meta分析导论_李国春2013译.pdf_by_PaddleOCR-VL-1.6.md (701793 
+chars)
+  Checkpoint saved after: load_markdown
+Found 113 images
+  - img_000_a2628418: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_001_0f6a7e19: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_002_d21720f6: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_003_47e42ab0: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_004_fab06a90: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_005_9bf2331b: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_006_d01e723b: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_007_fcebabe2: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_008_555c46a4: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_009_c74fc4b9: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_010_5a0d7c5e: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_011_61eb4f67: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_012_522089c4: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_013_9fbdb10b: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_014_aa36099f: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_015_275e4006: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_016_20a93309: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_017_fc5eed7f: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_018_70238c66: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_019_7c5975af: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_020_0cfd9961: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_021_32b45a00: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_022_9fc1be30: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_023_b40dfa48: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_024_e81aa863: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_025_f2a25519: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_026_861baaea: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_027_6c8f9438: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_028_1e9853e2: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_029_791292a5: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_030_12a1867a: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_031_79ada11a: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_032_a61b4e4a: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_033_c6f11671: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_034_bc31e4d0: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_035_8e7af5df: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_036_f5ba7317: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_037_88a46de2: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_038_66a68bfe: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_039_06677eb7: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_040_025888fe: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_041_541cb1f1: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_042_727f3755: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_043_bc514187: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_044_8ab85827: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_045_22f71c62: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_046_f4893199: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_047_126296f9: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_048_a04de1fb: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_049_d7ade939: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_050_b5291bc7: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_051_5871879d: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_052_dbc81f3c: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_053_be26788c: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_054_2728e48c: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_055_1fde1130: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_056_44d3a7dd: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_057_70358546: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_058_dd3157e9: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_059_49cf7659: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_060_7c33c363: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_061_02371965: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_062_5ac0dfd9: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_063_4dddf119: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_064_f42d18c4: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_065_11aed400: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_066_16bcc524: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_067_12456e1b: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_068_ec1db9aa: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_069_02cee644: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_070_01f20984: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_071_d99cf481: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_072_aee30a40: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_073_3a2088ff: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_074_bd5d7495: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_075_aa038081: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_076_9a506900: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_077_1190be3a: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_078_a0ea6c12: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_079_7c6c2bcd: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_080_fdc4f47e: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_081_46257dc3: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_082_b81ba6e6: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_083_328e2194: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_084_22169df7: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_085_1057e336: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_086_0f47f06e: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_087_d714c337: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_088_7c486dee: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_089_77bcba8c: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_090_b105043e: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_091_8a2cd15a: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_092_49bfef58: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_093_e1febcdb: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_094_c10093e2: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_095_013f0f4a: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_096_2efbdcc6: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_097_da9401b5: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_098_d5e3fe26: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_099_39cc4e96: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_100_17b71385: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_101_12e6bdbc: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_102_4a62981e: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_103_18e577b3: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_104_ed88d134: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_105_9840d284: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_106_b88471b7: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_107_e9cacd58: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_108_2c7f6a2d: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_109_54d6a2a5: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_110_69af30fe: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_111_a905f30b: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  - img_112_18450c54: 
+https://pplines-online.bj.bcebos.com/deploy/official/paddleo... (remote)
+  Checkpoint saved after: parse_markdown
+
+=== Layer 1: Strategy Generation ===
+  Generating strategy for img_000_a2628418...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...跨学科适用性。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_000_a2628418: type=other, domain=统计学 / 教育心理学 / 社会科学研究方法,
+confidence=high
+  Generating strategy for img_001_0f6a7e19...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...学中的权威性。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_001_0f6a7e19: type=other, domain=医学/流行病学/统计学/循证医学, 
+confidence=high
+  Generating strategy for img_002_d21720f6...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...果与图形要素。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_002_d21720f6: type=data_chart, domain=医学 / 流行病学 / 临床研究, 
+confidence=high
+  Generating strategy for img_003_47e42ab0...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...指标（如I²）。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_003_47e42ab0: type=data_chart, domain=医学 / 流行病学 / 临床研究, 
+confidence=high
+  Generating strategy for img_004_fab06a90...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...警示误用风险。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_004_fab06a90: type=formula_code, domain=统计学 / 元分析（Meta-analysis）
+/ 实验生态学, confidence=high
+  Generating strategy for img_005_9bf2331b...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...学或说明目的。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_005_9bf2331b: type=flow_diagram, domain=医学 / 流行病学 / 循证医学 / 
+生物统计学, confidence=high
+  Generating strategy for img_006_d01e723b...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...换）保持一致。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_006_d01e723b: type=schematic, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_007_fcebabe2...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...-逆转换’流程。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_007_fcebabe2: type=formula_code, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_008_555c46a4...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...的可视化表达。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_008_555c46a4: type=schematic, 
+domain=医学/流行病学/心理测量学/统计学（Meta分析方法学）, confidence=high
+  Generating strategy for img_009_c74fc4b9...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...权重’的原理。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_009_c74fc4b9: type=data_chart, domain=医学 / 流行病学 / 统计学, 
+confidence=high
+  Generating strategy for img_010_5a0d7c5e...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...出结构化描述。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_010_5a0d7c5e: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_011_61eb4f67...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...统计建模范式。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_011_61eb4f67: type=schematic, domain=医学/流行病学/统计学, 
+confidence=high
+  Generating strategy for img_012_522089c4...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...应模型的本质。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_012_522089c4: type=schematic, domain=统计学 / 元分析（Meta-analysis） / 
+流行病学 / 社会科学方法论, confidence=high
+  Generating strategy for img_013_9fbdb10b...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...含义准确无误。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_013_9fbdb10b: type=data_chart, domain=医学/流行病学/循证医学/统计学, 
+confidence=high
+  Generating strategy for img_014_aa36099f...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...量之间的关系。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_014_aa36099f: type=schematic, domain=统计学 / 元分析（Meta-analysis） / 
+流行病学 / 心理学研究方法, confidence=high
+  Generating strategy for img_015_275e4006...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...物统计学规范。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_015_275e4006: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_016_20a93309...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...专业表述规范。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_016_20a93309: type=schematic, domain=医学 / 流行病学 / 循证医学 / 
+统计学, confidence=high
+  Generating strategy for img_017_fc5eed7f...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...供的数值一致。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_017_fc5eed7f: type=schematic, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_018_70238c66...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...的Meta分析含义。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_018_70238c66: type=schematic, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_019_7c5975af...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...学知识的读者。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_019_7c5975af: type=data_chart, domain=医学 / 流行病学 / 
+元分析（meta-analysis）, confidence=high
+  Generating strategy for img_020_0cfd9961...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...医学报告场景。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_020_0cfd9961: type=data_chart, domain=医学 / 流行病学 / 循证医学 / 
+统计学, confidence=high
+  Generating strategy for img_021_32b45a00...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...或通用性描述。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_021_32b45a00: type=data_chart, domain=医学/流行病学/循证医学/统计学, 
+confidence=high
+  Generating strategy for img_022_9fc1be30...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...后对比与解读。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_022_9fc1be30: type=data_chart, domain=医学 / 流行病学 / 心理学 / 
+社会科学（Meta分析常见于这些领域）, confidence=high
+  Generating strategy for img_023_b40dfa48...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...下文严格一致。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_023_b40dfa48: type=data_chart, 
+domain=医学/心理学/社会科学（基于使用Hedges’ 
+g标准化均值差和D-L法进行元分析的上下文，常见于临床试验或行为科学研究）, 
+confidence=high
+  Generating strategy for img_024_e81aa863...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=....56、3.40等数值。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_024_e81aa863: type=data_chart, 
+domain=医学/流行病学/心理学（基于使用Hedges' 
+g、随机效应模型、OR值、森林图等术语，常见于临床或社会科学的系统综述与Meta分析）,
+confidence=high
+  Generating strategy for img_025_f2a25519...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...计与临床意义。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_025_f2a25519: type=data_chart, domain=医学/流行病学/循证医学, 
+confidence=high
+  Generating strategy for img_026_861baaea...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...这一关键结论。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_026_861baaea: type=data_chart, domain=医学 / 流行病学 / 心理学 / 
+社会科学（基于森林图在系统综述和元分析中的常见应用场景）, confidence=high
+  Generating strategy for img_027_6c8f9438...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...和给定上下文。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_027_6c8f9438: type=data_chart, 
+domain=医学/心理学/流行病学/社会科学（基于元分析、效应量、τ²估计、Fisher's 
+z转换等术语）, confidence=high
+  Generating strategy for img_028_1e9853e2...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...图中可见元素。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_028_1e9853e2: type=data_chart, domain=医学 / 流行病学 / 循证医学 / 
+统计学, confidence=high
+  Generating strategy for img_029_791292a5...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...ladder作为参照。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_029_791292a5: type=gel_electrophoresis, domain=分子生物学 / 生物化学, 
+confidence=high
+  Generating strategy for img_030_12a1867a...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...效应与异质性。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_030_12a1867a: type=data_chart, domain=医学 / 流行病学 / 临床研究, 
+confidence=high
+  Generating strategy for img_031_79ada11a...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...符号、图例等。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_031_79ada11a: type=data_chart, domain=医学 / 流行病学 / 
+统计学（元分析领域）, confidence=high
+  Generating strategy for img_032_a61b4e4a...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...空间位置一致。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_032_a61b4e4a: type=data_chart, domain=医学 / 流行病学 / 心理学 / 
+社会科学（元分析领域）, confidence=high
+  Generating strategy for img_033_c6f11671...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...计图形的理解。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_033_c6f11671: type=data_chart, domain=统计学 / 生物统计 / 
+实验科学（可能用于生物学、医学或心理学等领域的实验数据分析）, confidence=high
+  Generating strategy for img_034_bc31e4d0...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...可见内容作答。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_034_bc31e4d0: type=gel_electrophoresis, domain=分子生物学 / 生物化学, 
+confidence=high
+  Generating strategy for img_035_8e7af5df...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...统计术语准确。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_035_8e7af5df: type=data_chart, domain=统计学 / 元分析（Meta-analysis） /
+心理学或医学研究方法, confidence=high
+  Generating strategy for img_036_f5ba7317...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...免通俗化误读。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_036_f5ba7317: type=flow_diagram, 
+domain=医学/流行病学/循证医学（meta分析领域）, confidence=high
+  Generating strategy for img_037_88a46de2...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=... Q/p 值的关系。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_037_88a46de2: type=data_chart, domain=医学 / 流行病学 / 生物统计学, 
+confidence=high
+  Generating strategy for img_038_66a68bfe...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...其他图表类型。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_038_66a68bfe: type=data_chart, domain=生物学/医学, confidence=high
+  Generating strategy for img_039_06677eb7...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...注明不确定性。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_039_06677eb7: type=data_chart, domain=计算机科学 / 人工智能 / 强化学习, 
+confidence=medium
+  Generating strategy for img_040_025888fe...

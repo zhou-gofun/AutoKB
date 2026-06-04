@@ -38,6 +38,9 @@ class Settings(BaseSettings):
     input_dir: str = "./data/input"
     images_dir: str = "./data/images"
 
+    # Checkpoint
+    checkpoint_dir: str = "./data/checkpoints"
+
     # Processing
     image_context_window: int = 500
     chunk_size: int = 1000

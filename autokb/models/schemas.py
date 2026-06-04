@@ -41,6 +41,7 @@ class ImageInfo(BaseModel):
     position: int = Field(default=0, description="Character position in the markdown")
     local_path: str | None = Field(default=None, description="Resolved local file path if applicable")
     is_local: bool = Field(default=False, description="Whether the image is a local file")
+    tag_format: str = Field(default="markdown", description="Image tag format: 'markdown' for ![]() or 'html' for <img>")
 
 
 class DescriptionStrategy(BaseModel):

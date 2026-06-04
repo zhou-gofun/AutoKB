@@ -13,6 +13,17 @@ from autokb.models.schemas import ImageInfo
 # Match ![alt](url) — non-greedy, handles spaces in alt text
 IMAGE_PATTERN = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)")
 
+# Match HTML <img> tags — captures the full tag for attribute extraction
+# e.g. <img src="url" alt="text" width="50%" /> or <img src='url'>
+HTML_IMAGE_PATTERN = re.compile(
+    r"<img\s+[^>]*/?>",
+    re.IGNORECASE,
+)
+# Extract src attribute from an HTML tag
+HTML_SRC_PATTERN = re.compile(r'src=["\']([^"\']+)["\']', re.IGNORECASE)
+# Extract alt attribute from an HTML tag
+HTML_ALT_PATTERN = re.compile(r'alt=["\']([^"\']*)["\']', re.IGNORECASE)
+
 # Match markdown headings
 HEADING_PATTERN = re.compile(r"^(#{1,6})\s+(.+)$", re.MULTILINE)
 
@@ -20,11 +31,13 @@ HEADING_PATTERN = re.compile(r"^(#{1,6})\s+(.+)$", re.MULTILINE)
 def extract_images(markdown: str) -> list[ImageInfo]:
     """Extract all images from markdown with their surrounding context.
 
+    Supports both Markdown ![alt](url) syntax and HTML <img> tags.
     Returns a list of ImageInfo objects with image metadata and context text.
     """
     images: list[ImageInfo] = []
     window = settings.image_context_window
 
+    # --- Phase 1: Markdown-style images ---
     for i, match in enumerate(IMAGE_PATTERN.finditer(markdown)):
         alt_text = match.group(1).strip()
         url = match.group(2).strip()
@@ -53,6 +66,54 @@ def extract_images(markdown: str) -> list[ImageInfo]:
                 position=pos,
                 local_path=str(local_path) if local_path else None,
                 is_local=is_local,
+                tag_format="markdown",
+            )
+        )
+
+    # --- Phase 2: HTML <img> tags ---
+    html_offset = len(images)  # continue indexing from where markdown left off
+    for i, match in enumerate(HTML_IMAGE_PATTERN.finditer(markdown)):
+        tag_text = match.group(0)
+
+        # Extract src and alt from the matched tag
+        src_match = HTML_SRC_PATTERN.search(tag_text)
+        if not src_match:
+            continue  # skip <img> tags without src
+        url = src_match.group(1).strip()
+
+        alt_match = HTML_ALT_PATTERN.search(tag_text)
+        alt_text = alt_match.group(1).strip() if alt_match else ""
+
+        pos = match.start()
+
+        # Skip if this URL was already captured by the Markdown pattern
+        if any(img.url == url and img.position == pos for img in images):
+            continue
+
+        # Extract surrounding context
+        ctx_start = max(0, pos - window)
+        ctx_end = min(len(markdown), match.end() + window)
+        context_before = markdown[ctx_start:pos].strip()
+        context_after = markdown[match.end():ctx_end].strip()
+
+        # Determine if local file
+        is_local = _is_local_path(url)
+        local_path = _resolve_local_path(url) if is_local else None
+
+        # Generate stable image ID
+        image_id = _make_image_id(url, html_offset + i)
+
+        images.append(
+            ImageInfo(
+                image_id=image_id,
+                url=url,
+                alt_text=alt_text,
+                context_before=context_before,
+                context_after=context_after,
+                position=pos,
+                local_path=str(local_path) if local_path else None,
+                is_local=is_local,
+                tag_format="html",
             )
         )
 
@@ -89,10 +150,16 @@ def build_enhanced_markdown(
 
         replacement = _build_image_block(img, description, confidence, key_data)
 
-        original = f"![{img.alt_text}]({img.url})"
-        # Use regex for the replacement to handle the exact match
-        pattern = re.escape(f"![{img.alt_text}]") + r"\(" + re.escape(img.url) + r"\)"
-        result = re.sub(pattern, replacement, result, count=1)
+        if img.tag_format == "html":
+            # Replace the HTML <img> tag with the enhanced block
+            # Escape the URL for regex, but match the full <img ...> tag
+            url_escaped = re.escape(img.url)
+            pattern = r'<img\s+[^>]*?src=["\']' + url_escaped + r'["\'][^>]*?/?>'
+            result = re.sub(pattern, replacement, result, count=1, flags=re.IGNORECASE)
+        else:
+            # Standard Markdown image replacement
+            pattern = re.escape(f"![{img.alt_text}]") + r"\(" + re.escape(img.url) + r"\)"
+            result = re.sub(pattern, replacement, result, count=1)
 
     return result
 
@@ -193,8 +260,10 @@ def _build_image_block(
     key_data: list[str],
 ) -> str:
     """Build the enhanced image block to replace the original image tag."""
+    # For HTML images, convert to Markdown-style reference for consistency
+    img_ref = f"![{img.alt_text}]({img.url})"
     lines = [
-        f"![{img.alt_text}]({img.url})",
+        img_ref,
         "",
         f"<!-- IMAGE_META: id={img.image_id} url={img.url} confidence={confidence:.2f} -->",
         f"图片描述: {description}",
