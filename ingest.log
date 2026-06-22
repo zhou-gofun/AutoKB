@@ -480,3 +480,1314 @@ confidence=high
   ✓ img_039_06677eb7: type=data_chart, domain=计算机科学 / 人工智能 / 强化学习, 
 confidence=medium
   Generating strategy for img_040_025888fe...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...总结统计规律。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_040_025888fe: type=data_chart, domain=医学/流行病学/循证医学/统计学, 
+confidence=high
+  Generating strategy for img_041_541cb1f1...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...义与约束条件。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_041_541cb1f1: type=formula_code, 
+domain=医学/流行病学/循证医学（meta-analysis 领域）, confidence=high
+  Generating strategy for img_042_727f3755...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...观性至关重要。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_042_727f3755: type=gel_electrophoresis, domain=生物学 / 分子生物学, 
+confidence=high
+  Generating strategy for img_043_bc514187...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...述为真实条带。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_043_bc514187: type=gel_electrophoresis, domain=分子生物学 / 生物化学, 
+confidence=high
+  Generating strategy for img_044_8ab85827...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...构与统计含义。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_044_8ab85827: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_045_22f71c62...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...出结构化描述。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_045_22f71c62: type=data_chart, domain=统计学 / 元分析（Meta-analysis） /
+心理学或社会科学方法论, confidence=high
+  Generating strategy for img_046_f4893199...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...非仅外观描述。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_046_f4893199: type=data_chart, domain=统计学 / 心理学 / 
+医学研究（常见于效应量分析、元分析或实验结果呈现）, confidence=high
+  Generating strategy for img_047_126296f9...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=... 统计诊断结论。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_047_126296f9: type=data_chart, domain=经济学 / 计量经济学 / 统计学, 
+confidence=medium
+  Generating strategy for img_048_a04de1fb...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...释范围的影响。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_048_a04de1fb: type=data_chart, domain=统计学 / 元分析（Meta-analysis）/ 
+社会科学或医学研究方法, confidence=high
+  Generating strategy for img_049_d7ade939...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=... 的性质与局限。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_049_d7ade939: type=data_chart, domain=医学 / 流行病学 / 
+统计学（Meta-analysis 领域）, confidence=high
+  Generating strategy for img_050_b5291bc7...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...论结果可靠性。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_050_b5291bc7: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_051_5871879d...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...诊断中的作用。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_051_5871879d: type=data_chart, domain=经济学 / 统计学 / 计量经济学, 
+confidence=high
+  Generating strategy for img_052_dbc81f3c...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...的异质性评估。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_052_dbc81f3c: type=data_chart, domain=医学 / 流行病学 / 统计学, 
+confidence=high
+  Generating strategy for img_053_be26788c...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...归统计学含义。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_053_be26788c: type=data_chart, 
+domain=医学/流行病学/统计学（元分析领域）, confidence=high
+  Generating strategy for img_054_2728e48c...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...$）的本质差异。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_054_2728e48c: type=data_chart, domain=统计学 / 元分析（Meta-analysis）, 
+confidence=high
+  Generating strategy for img_055_1fde1130...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...类变化不敏感。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_055_1fde1130: type=schematic, domain=统计学 / 质量控制 / 工业工程, 
+confidence=high
+  Generating strategy for img_056_44d3a7dd...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...与绝对性差异。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_056_44d3a7dd: type=data_chart, domain=医学 / 流行病学 / 
+统计学（Meta分析领域）, confidence=high
+  Generating strategy for img_057_70358546...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...对总体均值）。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_057_70358546: type=data_chart, domain=统计学 / 元分析（Meta-analysis）, 
+confidence=high
+  Generating strategy for img_058_dd3157e9...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...的95%概率区间。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_058_dd3157e9: type=data_chart, domain=统计学 / 元分析（Meta-analysis）, 
+confidence=high
+  Generating strategy for img_059_49cf7659...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...公共卫生读者。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_059_49cf7659: type=data_chart, domain=医学 / 流行病学 / 循证医学 / 
+统计学, confidence=high
+  Generating strategy for img_060_7c33c363...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...度概念的理解。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_060_7c33c363: type=data_chart, domain=医学/流行病学/循证医学, 
+confidence=high
+  Generating strategy for img_061_02371965...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...测区间的含义。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_061_02371965: type=data_chart, domain=医学 / 流行病学 / 生物统计学, 
+confidence=high
+  Generating strategy for img_062_5ac0dfd9...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...统计模型特征。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_062_5ac0dfd9: type=data_chart, domain=医学 / 流行病学 / 心理学 / 
+生物统计学, confidence=high
+  Generating strategy for img_063_4dddf119...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...正文严格对应。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_063_4dddf119: type=data_chart, domain=医学 / 流行病学 / 生物统计学, 
+confidence=high
+  Generating strategy for img_064_f42d18c4...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...析的统计规范。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_064_f42d18c4: type=data_chart, 
+domain=医学/心理学/教育学（基于上下文中的tutoring study、Hedges' 
+g、固定效应模型等术语，常见于社会科学或临床医学的系统综述与Meta分析）, 
+confidence=high
+  Generating strategy for img_065_11aed400...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...临床研究场景。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_065_11aed400: type=data_chart, domain=医学 / 流行病学 / 循证医学 / 
+统计学, confidence=high
+  Generating strategy for img_066_16bcc524...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...中的统计意义。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_066_16bcc524: type=data_chart, domain=医学/流行病学/统计学, 
+confidence=high
+  Generating strategy for img_067_12456e1b...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...异质性的推断。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_067_12456e1b: type=table_screenshot, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_068_ec1db9aa...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...性估计的影响。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_068_ec1db9aa: type=flow_diagram, domain=医学/流行病学/循证医学/统计学, 
+confidence=high
+  Generating strategy for img_069_02cee644...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...效应量或方差。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_069_02cee644: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_070_01f20984...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...晰的语言描述。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_070_01f20984: type=data_chart, 
+domain=医学/流行病学/心理学（基于元分析、随机效应模型、效应量等术语，常见于循证
+医学或社会科学的系统综述）, confidence=high
+  Generating strategy for img_071_d99cf481...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...析的专业语境。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_071_d99cf481: type=table_screenshot, 
+domain=医学/流行病学/统计学（Meta分析）, confidence=high
+  Generating strategy for img_072_aee30a40...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...性估计的理解。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_072_aee30a40: type=table_screenshot, domain=医学 / 流行病学 / 
+元分析（meta-analysis）, confidence=high
+  Generating strategy for img_073_3a2088ff...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...的森林图片段。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_073_3a2088ff: type=data_chart, 
+domain=医学/流行病学/心理学（Meta分析常见于这些领域）, confidence=high
+  Generating strategy for img_074_bd5d7495...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...下文完全一致。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_074_bd5d7495: type=table_screenshot, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_075_aa038081...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...亚组分析’等。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_075_aa038081: type=data_chart, domain=医学 / 流行病学 / 心理学 / 
+社会科学（Meta 分析常见于这些领域）, confidence=high
+  Generating strategy for img_076_9a506900...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...%的研究间变异。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_076_9a506900: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_077_1190be3a...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...概念准确无误。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_077_1190be3a: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_078_a0ea6c12...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...统计处理步骤。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_078_a0ea6c12: type=data_chart, domain=医学 / 流行病学 / 循证医学, 
+confidence=high
+  Generating strategy for img_079_7c6c2bcd...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...不存在的信息。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_079_7c6c2bcd: type=data_chart, domain=医学/流行病学/循证医学, 
+confidence=high
+  Generating strategy for img_080_fdc4f47e...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...模型类型说明。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_080_fdc4f47e: type=data_chart, domain=医学 / 流行病学 / 公共卫生, 
+confidence=high
+  Generating strategy for img_081_46257dc3...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...学知识的读者。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_081_46257dc3: type=data_chart, domain=医学/流行病学/统计学, 
+confidence=high
+  Generating strategy for img_082_b81ba6e6...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...应解释的影响。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_082_b81ba6e6: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_083_328e2194...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...公共卫生意义。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_083_328e2194: type=data_chart, domain=医学 / 流行病学 / 循证医学, 
+confidence=high
+  Generating strategy for img_084_22169df7...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...流行病学含义。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_084_22169df7: type=data_chart, domain=医学 / 流行病学 / 循证医学, 
+confidence=high
+  Generating strategy for img_085_1057e336...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...X’，切勿臆测。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_085_1057e336: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_086_0f47f06e...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...}^2$的定义一致。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_086_0f47f06e: type=data_chart, domain=统计学 / 心理学 / 社会科学 / 
+Meta分析方法学, confidence=high
+  Generating strategy for img_087_d714c337...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...析知识的读者。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_087_d714c337: type=data_chart, domain=医学/流行病学/循证医学, 
+confidence=high
+  Generating strategy for img_088_7c486dee...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...这一关键概念。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_088_7c486dee: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_089_77bcba8c...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...定量、无歧义。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_089_77bcba8c: type=data_chart, domain=医学/生物统计学/临床流行病学, 
+confidence=high
+  Generating strategy for img_090_b105043e...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...医学研究人员。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_090_b105043e: type=data_chart, domain=医学/生物统计学/流行病学, 
+confidence=high
+  Generating strategy for img_091_8a2cd15a...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...划或结果解释。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_091_8a2cd15a: type=data_chart, domain=医学 / 流行病学 / 生物统计学, 
+confidence=high
+  Generating strategy for img_092_49bfef58...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...范的中文描述。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_092_49bfef58: type=data_chart, domain=医学/流行病学/循证医学, 
+confidence=high
+  Generating strategy for img_093_e1febcdb...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...结果的稳健性。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_093_e1febcdb: type=data_chart, domain=医学 / 流行病学 / 循证医学, 
+confidence=high
+  Generating strategy for img_094_c10093e2...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...几何方式统一。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_094_c10093e2: type=schematic, domain=医学/心理学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_095_013f0f4a...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...中的核心地位。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_095_013f0f4a: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_096_2efbdcc6...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...但易懂的语言。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_096_2efbdcc6: type=data_chart, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_097_da9401b5...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...正的常见误解。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_097_da9401b5: type=data_chart, domain=统计学 / 心理学 / 流行病学 / 
+医学研究方法, confidence=high
+  Generating strategy for img_098_d5e3fe26...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...上下文推测’。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_098_d5e3fe26: type=data_chart, domain=医学 / 流行病学 / 心理学 / 
+社会科学（基于上下文提及的Meta分析、p值、效应量等术语，常见于循证医学或行为科学
+研究）, confidence=high
+  Generating strategy for img_099_39cc4e96...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...和异质性信息。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_099_39cc4e96: type=data_chart, domain=医学 / 流行病学 / 生物统计学, 
+confidence=high
+  Generating strategy for img_100_17b71385...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...析的专业语境。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_100_17b71385: type=data_chart, domain=统计学 / 元分析（Meta-analysis） /
+心理学或医学研究方法, confidence=high
+  Generating strategy for img_101_12e6bdbc...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...理解核心结论。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_101_12e6bdbc: type=data_chart, domain=医学 / 流行病学 / 循证医学, 
+confidence=high
+  Generating strategy for img_102_4a62981e...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...视觉权重逻辑。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_102_4a62981e: type=data_chart, domain=医学 / 流行病学 / 循证医学 / 
+元分析（Meta-analysis）, confidence=high
+  Generating strategy for img_103_18e577b3...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...结其论证意义。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_103_18e577b3: type=data_chart, domain=医学 / 流行病学 / 循证医学, 
+confidence=high
+  Generating strategy for img_104_ed88d134...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...82、0.67、0.91）。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_104_ed88d134: type=data_chart, domain=医学（临床流行病学 / 循证医学）, 
+confidence=high
+  Generating strategy for img_105_9840d284...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...值±标准差）。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_105_9840d284: type=ui_screenshot, domain=医学 / 流行病学 / 循证医学 / 
+生物统计学, confidence=high
+  Generating strategy for img_106_b88471b7...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...’，切勿臆测。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_106_b88471b7: type=ui_screenshot, 
+domain=医学/流行病学/循证医学/生物统计学, confidence=high
+  Generating strategy for img_107_e9cacd58...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...性检验的支持。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_107_e9cacd58: type=ui_screenshot, domain=医学/流行病学/循证医学, 
+confidence=high
+  Generating strategy for img_108_2c7f6a2d...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...程的专业理解。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_108_2c7f6a2d: type=ui_screenshot, domain=医学/流行病学/循证医学, 
+confidence=high
+  Generating strategy for img_109_54d6a2a5...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...未提及的功能。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_109_54d6a2a5: type=ui_screenshot, domain=医学/流行病学/循证医学, 
+confidence=high
+  Generating strategy for img_110_69af30fe...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...量的后续计算。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_110_69af30fe: type=ui_screenshot, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Generating strategy for img_111_a905f30b...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...能用于分析”。"), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_111_a905f30b: type=ui_screenshot, domain=经济学 / 流行病学 / 
+医学研究（元分析）, confidence=high
+  Generating strategy for img_112_18450c54...
+/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected `none` - serialized value may not be as expected [field_name='parsed', input_value=ParseStrategy(image_type=...分述关键元素。'), input_type=ParseStrategy])
+  return self.__pydantic_serializer__.to_python(
+  ✓ img_112_18450c54: type=ui_screenshot, domain=医学/流行病学/生物统计学, 
+confidence=high
+  Checkpoint saved after: generate_strategies
+
+=== Layer 2: model_a Description ===
+
+=== Layer 2: model_b Description ===
+  ✓ img_000_a2628418 (openai): 
+该图片展示了一本学术书籍的封面，书名为《Meta分析导论》，副标题明确指出其内容为Me
+ta分析（即荟...
+  ✓ img_000_a2628418 (qwen): 
+该图片展示了一本学术书籍的封面标志，为一个深蓝色背景上的白色圆形徽标，内部包含一
+个抽象的符号，形似字...
+  ✓ img_001_0f6a7e19 (openai): 该图像为学术专著《Meta 
+分析导论》的封面局部。封面明确标明此书为关于Meta分析方法的学术著作。...
+  ✓ img_001_0f6a7e19 (qwen): - **description**:...
+  ✓ img_002_d21720f6 (openai): 该图是一张Meta分析中的森林图，标题为‘图1.1 
+他汀类药物高剂量和标准剂量的比较(Cannon ...
+  ✓ img_003_47e42ab0 (openai): 该图是一张用于Meta分析的森林图（Forest 
+Plot），标题为‘图2.1 链激酶对死亡率的影响...
+  ✓ img_002_d21720f6 (qwen): - **description**:
+这是一张Meta分析中的森林图（forest plot），用于...
+  ✓ img_004_fab06a90 (openai): 
+该图片是一张以LaTeX排版的统计公式图，用于元分析（Meta-analysis）中定义‘反应比’（
+...
+  ✓ img_003_47e42ab0 (qwen): - **description**:
+这是一张森林图（Forest Plot），用于展示一项Meta...
+  ✓ img_005_9bf2331b (openai): 该图是一张方法学流程图，标题为“图 5.1 
+以对数单位的风险比分析”，用于说明在Meta分析中处理风...
+  ✓ img_006_d01e723b (openai): 
+该图是一张概念示意图，用于阐释在Meta分析中为何及如何使用比数比（Odds Ratio, 
+OR）的...
+  ✓ img_007_fcebabe2 (openai): 图6.1 
+展示了在Meta分析中处理相关系数（r）作为效应量时，采用Fisher z转换的标准方法。...
+  ✓ img_004_fab06a90 (qwen): - **description**:
+该图展示了一个元分析（Meta-analysis）中使用“反应...
+  ✓ img_008_555c46a4 (openai): 
+图7.1以标准化均值差（d）作为中心枢纽，构建了一个效应量转换网络。图中左侧标注‘二
+分类数据’，其对...
+  ✓ img_005_9bf2331b (qwen): - **description**:
+这是一张医学统计学领域的方法学流程图，展示了在Meta分析中对...
+  ✓ img_009_c74fc4b9 (openai): 
+该图是Meta分析中森林图的一种教学变体，旨在说明样本含量对效应量估计精度的影响。图
+中展示三个独立研...
+  ✓ img_006_d01e723b (qwen): - **description**:
+该图是一张**概念示意图**，用于说明在Meta分析中对多个独...
+  ✗ img_010_5a0d7c5e (openai): 3 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_011_61eb4f67 (openai): 
+该图是一张概念示意图（schematic），用于阐释固定效应模型下真实效应值的设定。图中
+横轴表示纳入...
+  ✓ img_007_fcebabe2 (qwen): - **description**:
+该图示（图6.1）展示了在Meta分析中处理相关系数（r）作为...
+  ✓ img_012_522089c4 (openai): 
+该图是一张概念示意图，用于阐释元分析中固定效应模型的基本假设。图中纵轴表示效应值
+大小，横轴表示研究编...
+  ✗ img_013_9fbdb10b (openai): 3 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_008_555c46a4 (qwen): - **description**:
+该图展示了一种用于Meta分析中不同研究类型效应量转换的流程结...
+  ✓ img_014_aa36099f (openai): 
+图11.3展示了固定效应模型下三个独立研究（研究1、研究2、研究3）的抽样误差分布。图
+中包含三条正态...
+  ✓ img_015_275e4006 (openai): 该图展示随机效应Meta分析中真实效应值（true effect
+sizes）的概念性分布。图中横轴...
+  ✓ img_009_c74fc4b9 (qwen): - **description**:
+该图是Meta分析中森林图的一种变体，用于说明样本量对估计精度...
+  ✓ img_016_20a93309 (openai): 该图是一张概念性示意图，标题为‘图12.1 
+随机效应模型——真值的分布’，用于阐释随机效应模型的基本...
+  ✓ img_017_fc5eed7f (openai): 
+该示意图展示了随机效应模型中观察效应值的构成机制。图中横轴（或纵轴，具体方向[不
+确定]）表示‘效应值...
+  ✓ img_010_5a0d7c5e (qwen): ```json
+{
+"description": "该图表为一张森林图（forest plot）风格...
+  ✓ img_018_70238c66 (openai): 图12.4 展示了随机效应模型中观测效应值 Yᵢ 
+的两层变异结构。图中，总体均值 μ 以一个三角形符...
+  ✓ img_011_61eb4f67 (qwen): - **description**:
+这是一张概念示意图（schematic），用于说明固定效应模型...
+  ✓ img_019_7c5975af (openai): 该图是一张森林图（Forest Plot），标题为‘图13.1 
+固定效应模型——显示相对权重的森林图...
+  ✓ img_012_522089c4 (qwen): - **description**:
+该图是一幅概念示意图，用于说明元分析中固定效应模型的基本假设。...
+  ✓ img_020_0cfd9961 (openai): 该图像包含两张森林图（Forest 
+Plot），用于Meta分析结果的可视化展示。图13.1采用固定...
+  ✓ img_013_9fbdb10b (qwen): - **description**:
+该图展示了固定效应模型中真实效应值与各研究观察效应值之间的关系...
+  ✓ img_021_32b45a00 (openai): 
+图13.3展示的是固定效应模型下的森林图，用于说明当纳入的多项研究均具有极大样本量时
+的情形。在此设定...
+  ✓ img_022_9fc1be30 (openai): 该图片包含两个并列的森林图（forest 
+plots），分别对应图13.3（固定效应模型）和图13....
+  ✓ img_014_aa36099f (qwen): - **description**:
+该图展示了固定效应模型中三个独立研究（研究1、研究2、研究3）...
+  ✓ img_023_b40dfa48 (openai): 
+图14.1为一项元分析的森林图，采用固定效应模型展示数据集1中各独立研究的标准化均值
+差（Hedges...
+  ✓ img_015_275e4006 (qwen): - **description**:
+该图展示了一个正态分布曲线，用于表示随机效应Meta分析中不同...
+  ✓ img_024_e81aa863 (openai): 图14.2是一张森林图（forest 
+plot），用于综合多个独立研究的效应量，具体展示数据集1中各...
+  ✓ img_016_20a93309 (qwen): - **description**:
+该图是随机效应模型的概念性示意图，用于说明在Meta分析中不同...
+  ✓ img_025_f2a25519 (openai): 该图是一张固定效应模型下的森林图（Forest 
+Plot），标题为‘图14.3 数据集2 固定效应权...
+  ✓ img_026_861baaea (openai): {
+"description": "该图是固定效应模型下的森林图，标题为‘图14.3 数据集2固定效...
+  ✓ img_017_fc5eed7f (qwen): - **description**:
+该图是随机效应模型的示意图，用于说明在多个研究中观察到的效应值...
+  ✓ img_027_6c8f9438 (openai): 
+图14.5（固定效应模型）和图14.6（随机效应模型）均为森林图，用于展示‘数据集3’中至
+少6项独立...
+  ✓ img_018_70238c66 (qwen): - **description**:
+该图展示了Meta分析中随机效应模型的两层变异结构。横轴表示效...
+  ✓ img_028_1e9853e2 (openai): 该图是一张森林图（forest 
+plot），用于展示多项独立研究的效应量点估计值及其对应的95%可信...
+  ✓ img_019_7c5975af (qwen): ```json
+{
+"description": "这是一张森林图，用于展示6项独立研究在固定效应模...
+  ✓ img_029_791292a5 (openai): 
+该凝胶电泳图像显示多个垂直泳道，背景均匀、无明显高背景或染色不均现象。条带清晰、
+边界锐利，呈水平直线...
+  ✗ img_030_12a1867a (openai): 1 validation error for ImageDescription
+key_data.0
+  Input should be a valid string [type=string_type, input_value={'study_label': 
+'[无法...or_n': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_020_0cfd9961 (qwen): ```json
+{
+"description": "该图是一张森林图（Forest Plot），用于...
+  ✓ img_031_79ada11a (openai): 
+该森林图的核心目的是展示多个独立研究的效应量估计及其变异性，用于评估研究间异质性
+（即离散度）与各研究...
+  ✓ img_032_a61b4e4a (openai): 该图是一张森林图（forest 
+plot），用于元分析中综合多个独立研究的效应量估计。图中从上至下依...
+  ✓ img_021_32b45a00 (qwen): - **description**:
+本图为固定效应模型下的森林图，用于展示多个大样本研究的效应尺度...
+  ✓ img_033_c6f11671 (openai): {...
+  ✓ img_034_bc31e4d0 (openai): 
+由于未提供实际的凝胶电泳图像，无法进行视觉分析。根据任务要求，所有判断必须基于图
+像可见内容，因此无法...
+  ✓ img_022_9fc1be30 (qwen): ```json
+{
+"description": "该图片展示的是两个并列的森林图（forest p...
+  ✓ img_035_8e7af5df (openai): 
+图16.2包含四个子图（A、B、C、D），每个子图展示6项研究的效应量点估计（以点或菱形
+表示）及其9...
+  ✓ img_023_b40dfa48 (qwen): - **description**:
+本图是一张森林图（Forest Plot），用于展示一项元分析...
+  ✓ img_036_f5ba7317 (openai): 这是一张流程图，标题为‘图16.3 
+从Q和df计算T²和I²的流程图’，用于说明在meta分析中如何...
+  ✗ img_037_88a46de2 (openai): 4 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string [type=string_type, input_value={'panel': 'A', 
+'k': 6, 'Q...alue': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string [type=string_type, input_value={'panel': 'B', 
+'k': 6, 'Q...alue': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string [type=string_type, input_value={'panel': 'C', 
+'k': 12, '...alue': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string [type=string_type, input_value={'panel': 'D', 
+'k': 12, '...alue': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_024_e81aa863 (qwen): - **description**:
+这是一张典型的Meta分析森林图（forest plot），用...
+  ✓ img_038_66a68bfe (openai): 
+该图是一张带误差棒的柱状图，包含两个独立比较组，分别标记为C图和D图。每组由一根柱
+子表示其测量结果的...
+  ✓ img_039_06677eb7 (openai): 
+该图表为折线图，用于可视化强化学习智能体在训练过程中动作价值函数（Q值）的动态演
+化。横轴表示训练进程...
+  ✓ img_025_f2a25519 (qwen): ```json
+{
+"description": "这是一张固定效应模型下的森林图，用于展示6项研究...
+  ✗ img_040_025888fe (openai): 4 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_041_541cb1f1 (openai): 
+该图片展示的是循证医学或meta分析中用于估计研究间异质性方差的统计量T²的数学定义。
+图中包含两个核...
+  ✓ img_026_861baaea (qwen): - **description**:
+这是一张固定效应模型下的森林图，用于合并6项独立研究的比值比（...
+  ✓ img_042_727f3755 (openai): 
+该凝胶电泳图像显示为DNA琼脂糖凝胶电泳图，依据是条带呈现清晰、锐利的离散带状形态
+，且分子量标记（l...
+  ✓ img_043_bc514187 (openai): 
+无法提供具体描述，因为未提供实际的凝胶电泳图像。根据任务要求，所有分析必须基于可
+见图像内容，而当前输...
+  ✓ img_027_6c8f9438 (qwen): ```json
+{
+"description": "该图是一张森林图（Forest Plot），用于...
+  ✓ img_044_8ab85827 (openai): 
+这是一张用于阐释元分析中异质性度量T²如何受两类变异影响的教学型数据图表。图16.5包
+含四个子图（A...
+  ✓ img_028_1e9853e2 (qwen): ```json
+{
+"description": "该图是一组森林图（forest plot），用于...
+  ✗ img_045_22f71c62 (openai): 4 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string [type=string_type, input_value={'panel': 'A', 
+'summary_e...erval_95': [0.04, 0.79]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string [type=string_type, input_value={'panel': 'B', 
+'summary_e...rval_95': [-0.35, 1.17]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string [type=string_type, input_value={'panel': 'C', 
+'summary_e...terval_95': [0.0, 0.39]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string [type=string_type, input_value={'panel': 'D', 
+'summary_e...erval_95': [0.01, 0.79]}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_046_f4893199 (openai): 
+该图展示两张正态分布曲线（钟形曲线），分别标记为C图和D图，用于表示效应量的概率密
+度分布。横轴代表标...
+  ✓ img_029_791292a5 (qwen): ```json
+{
+"description": "该图像显示了一张垂直方向的凝胶电泳图，包含多个泳...
+  ✓ img_047_126296f9 (openai): 
+该图表用于诊断计数数据模型（如泊松回归）是否存在过度离散问题。图表类型为观测方差
+（observed ...
+  ✓ img_030_12a1867a (qwen): ```json
+{
+"description": "这是一张森林图（forest plot），用于展...
+  ✓ img_048_a04de1fb (openai): 
+该图是一张二维坐标系下的关系图，横轴标注为‘超额离散度’（Excess 
+dispersion），纵轴...
+  ✓ img_031_79ada11a (qwen): ```json
+{...
+  ✓ img_049_d7ade939 (openai): 
+该图包含四个森林图子图（A、B、C、D），用于展示不同模拟情景下多个研究的效应量及其
+95%置信区间。...
+  ✓ img_050_b5291bc7 (openai): 该图像包含两张并列的森林图（Forest 
+Plot），分别标记为C图和D图，用于Meta分析中展示多...
+  ✓ img_051_5871879d (openai): 图 16.7 
+展示了一张用于诊断计数数据回归模型中是否存在超额离散的离散度诊断图。横轴表示模型
+拟合所...
+  ✓ img_032_a61b4e4a (qwen): ```json
+{...
+  ✓ img_052_dbc81f3c (openai): 
+该图表是一张模拟或理论关系图，用于阐释元分析中统计异质性指标 $ I^{2} $ 
+如何随‘超额离散度...
+  ✓ img_033_c6f11671 (qwen): ```json
+{...
+  ✓ img_053_be26788c (openai): 
+图16.8是一张用于阐释元分析中异质性指标差异的森林图，包含左右两个并列子图A和B。每
+个子图展示了多...
+  ✓ img_034_bc31e4d0 (qwen): ```json
+{
+"description": "该图像显示的并非典型的凝胶电泳图谱，而是一张统计...
+  ✓ img_054_2728e48c (openai): 
+该图是一张解释性概念示意图，用于阐明在元分析中影响绝对异质性指标 $ T^{2} $ 
+但不影响相对异...
+  ✓ img_055_1fde1130 (openai): 该图是一张概念性示意图（schematic），用于教学说明
+Hotelling's T² 控制图与单...
+  ✗ img_056_44d3a7dd (openai): 4 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_035_8e7af5df (qwen): - **description**:
+该图展示了四个子图（A、B、C、D），用于说明Cochran’...
+  ✓ img_057_70358546 (openai): 
+该图是一张数据图表，用于可视化元分析中基于总体参数估计的预测区间（prediction 
+interv...
+  ✓ img_036_f5ba7317 (qwen): - **description**:
+这是一张流程图，用于说明在meta分析中如何从异质性检验统计量...
+  ✓ img_058_dd3157e9 (openai): 该图是一张预测区间图（prediction interval 
+plot），用于随机效应元分析中展示未...
+  ✓ img_037_88a46de2 (qwen): ```json
+{
+"description": "这是一张用于医学或流行病学元分析的森林图，旨在展...
+  ✓ img_059_49cf7659 (openai): 
+图17.3展示了一张用于Meta分析的森林图变体，重点突出可信区间（CI）与预测区间（PI）
+的图形表...
+  ✓ img_038_66a68bfe (qwen): ```json
+{...
+  ✓ img_060_7c33c363 (openai): 
+图17.4展示在四个不同纳入研究数量（6、24、60、1002）下，Meta分析中平均效应量的95%
+...
+  ✓ img_061_02371965 (openai): 
+这是一张随机效应模型下的预测区间森林图，用于展示多个独立研究在标准化均值差（SMD
+）尺度上的效应量估...
+  ✓ img_039_06677eb7 (qwen): - **description**:
+该图表为一条垂直排列的点线图（或称“dot plot”），用于...
+  ✓ img_062_5ac0dfd9 (openai): 该图是一张森林图（Forest Plot），标题为‘图18.2 
+数据2 森林图——随机效应加权的预测...
+  ✓ img_040_025888fe (qwen): ```json
+{
+"description": "该图表为元分析中用于展示异质性检验（Cochra...
+  ✗ img_063_4dddf119 (openai): 5 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.4
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_064_f42d18c4 (openai): 该图是一张森林图（Forest 
+Plot），用于Meta分析中的亚组比较，展示了一项关于辅导干预的固...
+  ✓ img_041_541cb1f1 (qwen): - **description**:
+该图片为一张来自循证医学或 meta 分析领域的统计图表，主要...
+  ✓ img_065_11aed400 (openai): 图19.2为一项Meta分析中的亚组森林图（forest 
+plot），展示在固定效应模型下两个预设亚...
+  ✓ img_042_727f3755 (qwen): ```json
+{
+"description": "该图像并非凝胶电泳图，而是一张统计学图表，显示了...
+  ✓ img_066_16bcc524 (openai): 
+图19.3是一张固定效应模型下的森林图，用于可视化异质性Q检验的结果。图中包含两个独
+立的‘研究’亚组...
+  ✓ img_067_12456e1b (openai): 
+该表格为固定效应模型下Meta分析亚组分析的计算过程展示。表格结构化呈现了各纳入研究
+的统计量及汇总结...
+  ✓ img_068_ec1db9aa (openai): 
+该流程图标题为“选择计算模型的流程图”，用于指导研究者在亚组分析中选择合适的效应量
+合并模型。流程起始...
+  ✓ img_043_bc514187 (qwen): ```json
+{
+"description": "该图像显示的是一张凝胶电泳图谱，包含多个水平条带...
+  ✓ img_069_02cee644 (openai): 
+图19.5是一张元分析森林图，采用随机效应模型，且异质性参数τ²按亚组独立估计。图中垂
+直中线代表无效...
+  ✓ img_044_8ab85827 (qwen): - **description**:
+这是一张用于阐释元分析中异质性度量 $T^2$ 如何受超额离散...
+  ✓ img_070_01f20984 (openai): {
+"description": "该图是一张基于随机效应模型的亚组分析森林图，题为‘图19.6 随...
+  ✓ img_045_22f71c62 (qwen): ```json
+{
+"description": "该图展示了四个子图（A、B、C、D）的元分析效应...
+  ✓ img_071_d99cf481 (openai): 
+该图片为一张结构化数据表格，属于统计学Meta分析领域，具体来自教材中标注为‘表19.8’
+的部分，标...
+  ✓ img_046_f4893199 (qwen): - **description**:
+该图展示了一个效应量分布的统计图形，属于元分析中常见的随机效应...
+  ✓ img_072_aee30a40 (openai): 
+该图片为一张统计表格截图，属于医学元分析领域。表格标题为‘表19.9 
+τ²值计算的合并估计统计量’，...
+  ✓ img_073_3a2088ff (openai): 该图是Meta分析中森林图（forest 
+plot）的一个局部截图，标题为‘随机效应模型(τ²值的综...
+  ✓ img_047_126296f9 (qwen): - **description**:
+该图表为用于诊断计数数据模型中是否存在超额离散（over-di...
+  ✓ img_074_bd5d7495 (openai): 
+该图片展示的是医学Meta分析教材中标注为‘表19.13’的统计表格，用于在随机效应模型框
+架下对两个...
+  ✓ img_075_aa038081 (openai): 该图是一张森林图，展示两个亚组（标记为 A 和 
+B）中各包含的 5 个独立研究的效应量估计及其 95...
+  ✓ img_048_a04de1fb (qwen): - **description**:
+该图表为二维坐标系下的关系图，横轴表示从 -1.0 到 1.0...
+  ✓ img_076_9a506900 (openai): 
+图19.12展示了两条正态分布曲线，分别代表随机效应模型下两种情境中真实效应量的后验
+分布。第一条曲线...
+  ✓ img_077_1190be3a (openai): 
+图19.12和图19.13为两个并列的分段条形图，用于可视化元分析中变异来源的分解。图19.1
+2标题...
+  ✓ img_049_d7ade939 (qwen): ```json
+{
+"description": "该图包含四个子图（A、B、C、D），均为森林图形...
+  ✗ img_078_a0ea6c12 (openai): 14 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+1, 'point...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+2, 'point...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+3, 'point...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+4, 'point...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.4
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+5, 'point...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.5
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+6, 'point...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.6
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+7, 'point...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.7
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+8, 'point...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.8
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+9, 'point...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.9
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+10, 'poin...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.10
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+11, 'poin...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.11
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+12, 'poin...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.12
+  Input should be a valid string [type=string_type, input_value={'study_index': 
+13, 'poin...pper': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.13
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_050_b5291bc7 (qwen): - **description**:
+该图是一张森林图（Forest Plot），用于展示多个研究的...
+  ✓ img_079_7c6c2bcd (openai): 该图是一张森林图（Forest Plot），标题为‘图 20.1 
+固定效应模型——BCG 数据的森林...
+  ✓ img_051_5871879d (qwen): - **description**:
+该图为一张用于诊断计数数据回归模型中是否存在超额离散（over...
+  ✗ img_080_fdc4f47e (openai): 6 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.4
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.5
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_052_dbc81f3c (qwen): - **description**:
+该图表为一张模拟或理论关系图，用于阐释元分析中统计异质性指标 ...
+  ✗ img_081_46257dc3 (openai): 1 validation error for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_082_b81ba6e6 (openai): 
+图20.3和图20.4共同展示了在Meta回归分析中，协变量（横轴）与人群效应量（纵轴）之间
+的关系。...
+  ✓ img_053_be26788c (qwen): - **description**:
+该图是医学元分析中的森林图（Forest Plot），用于展示...
+  ✗ img_083_328e2194 (openai): 3 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_054_2728e48c (qwen): - **description**:
+该图是一张解释性概念图，用于说明在元分析中影响 $ T^2 $...
+  ✓ img_084_22169df7 (openai): 
+图20.6展示了一项随机效应模型下的Meta回归分析，旨在评估地理纬度作为效应修饰因子对
+卡介苗（BC...
+  ✓ img_055_1fde1130 (qwen): - **description**:
+本图为一张概念性示意图（非真实数据图），用于说明在多变量统计过...
+  ✓ img_085_1057e336 (openai): 
+该图是一幅Meta回归的数据可视化图，用于展示协变量如何解释研究间的异质性。根据作者
+说明，坐标轴已转...
+  ✓ img_056_44d3a7dd (qwen): ```json
+{...
+  ✓ img_086_0f47f06e (openai): 
+图20.7和图20.8构成一组对比图，用于展示Meta回归中引入协变量前后组间异质性（以$T^2
+$表...
+  ✓ img_057_70358546 (qwen): - **description**:
+这是一张用于可视化元分析中**预测区间**（predictio...
+  ✓ img_087_d714c337 (openai): 
+该图表为Meta回归中用于可视化协变量（纬度）对方差解释能力的示意图。图中包含两条水
+平线段：上部线段...
+  ✓ img_058_dd3157e9 (qwen): - **description**:
+该图是元分析中用于展示随机效应模型下**预测区间**（pred...
+  ✓ img_088_7c486dee (openai): 该图是一张森林图（forest 
+plot），用于展示5个独立随机对照试验的效应估计及其Meta分析合...
+  ✗ img_089_77bcba8c (openai): 6 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.4
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.5
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_059_49cf7659 (qwen): - **description**:...
+  ✓ img_090_b105043e (openai): 
+图29.2是一张数据折线图，用于展示在固定效应模型Meta分析中，检验效能（Power）如何
+随纳入研...
+  ✗ img_091_8a2cd15a (openai): 6 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.4
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.5
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_060_7c33c363 (qwen): - **description**:
+该图展示了在不同纳入研究数量（6、24、60、1002）下，M...
+  ✓ img_092_49bfef58 (openai): 
+该图是一张用于评估发表偏倚的漏斗图，题为‘被动吸烟与肺癌——漏斗图’。X轴表示相对风
+险（RR）的自然...
+  ✓ img_061_02371965 (qwen): - **description**:
+这是一张基于随机效应模型的森林图（Forest Plot），用...
+  ✗ img_093_e1febcdb (openai): 4 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string [type=string_type, input_value={'type': 
+'original_studie...ount': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_094_c10093e2 (openai): 
+图32.1包含两条平行的水平线段，用于说明效应量区间估计与假设检验之间的等价关系。上
+方线段代表效应量...
+  ✓ img_062_5ac0dfd9 (qwen): - **description**:...
+  ✗ img_095_013f0f4a (openai): 2 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string ', 'p_value': 0.119}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string ', 'p_value': '<0.001'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_063_4dddf119 (qwen): - **description**:
+该图是一张森林图（forest plot），用于展示多个研究在...
+  ✗ img_096_2efbdcc6 (openai): 3 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✗ img_097_da9401b5 (openai): 3 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_064_f42d18c4 (qwen): - **description**:
+该图是一张森林图（Forest Plot），用于展示一项关于辅...
+  ✗ img_098_d5e3fe26 (openai): 4 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string ', 'p_value': '0.057'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string ', 'p_value': '0.035'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string ', 'p_value': '0.057'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string ', 'p_value': '0.035'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_065_11aed400 (qwen): - **description**:
+本图为Meta分析中的亚组森林图（forest plot），采...
+  ✗ img_099_39cc4e96 (openai): 4 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string [type=string_type, input_value={'subset_label':
+'子集1...ificant': '[不确定]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string [type=string_type, input_value={'subset_label':
+'子集2...ificant': '[不确定]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string [type=string_type, input_value={'subset_label':
+'子集3...ificant': '[不确定]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string '}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_100_17b71385 (openai): {
+"description": "该图是一张典型的森林图（forest plot），用于可视化元分...
+  ✓ img_066_16bcc524 (qwen): - **description**:
+该图是固定效应模型下的森林图，用于展示两个独立研究（A组和B组...
+  ✓ img_101_12e6bdbc (openai): 这是一张森林图（Forest 
+Plot），用于在循证医学或流行病学Meta分析中展示多个独立研究的效...
+  ✓ img_067_12456e1b (qwen): ```json
+{
+"description": "这是一张结构化统计表格，用于展示在固定效应模型下...
+  ✓ img_068_ec1db9aa (qwen): ```json
+{
+"description": "这是一张用于指导元分析中选择模型的决策流程图。流...
+  ✗ img_102_4a62981e (openai): 9 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.4
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.5
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.6
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.7
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.8
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_069_02cee644 (qwen): - **description**:
+该图是一张元分析森林图，采用随机效应模型，其中异质性参数 τ²...
+  ✓ img_103_18e577b3 (openai): 该图是一张森林图（Forest 
+Plot），题为‘图43.1：5个模拟研究的森林图和一个新试验的森林...
+  ✓ img_070_01f20984 (qwen): - **description**:
+该图是一张基于随机效应模型的亚组森林图，用于展示两个亚组（A组...
+  ✗ img_104_ed88d134 (openai): 7 validation errors for ImageDescription
+key_data.0
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.1
+  Input should be a valid string 
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.2
+  Input should be a valid string [type=string_type, input_value={'study_year': 
+'1998', 'p...ription': '[不确定]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.3
+  Input should be a valid string [type=string_type, input_value={'study_year': 
+'2000', 'p...tion': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.4
+  Input should be a valid string [type=string_type, input_value={'study_year': 
+'[其他...tion': '[无法识别]'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.5
+  Input should be a valid string '}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+key_data.6
+  Input should be a valid string '}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+  ✓ img_071_d99cf481 (qwen): - **description**:
+该图片为一张结构化数据表格与森林图的组合，属于统计学Meta分...
+  ✓ img_105_9840d284 (openai): 该图片为 Comprehensive Meta-Analysis (CMA) 2.0 
+软件的用户界面...
+  ✓ img_072_aee30a40 (qwen): - **description**:
+该图片为一张来自医学或流行病学元分析文献的统计表格截图，标题为...
+  ✓ img_106_b88471b7 (openai): {
+"description": "该截图展示的是CMA（Comprehensive Meta-An...
+  ✓ img_073_3a2088ff (qwen): - **description**:
+该图是Meta分析中森林图（forest plot）的局部截图...
+  ✓ img_107_e9cacd58 (openai): 该截图展示Comprehensive Meta-Analysis (CMA) 
+软件的分析界面（图44...
+  ✓ img_108_2c7f6a2d (openai): 
+该截图显示的是Cochrane协作网官方软件RevMan（Review Manager）中的交互式数...
+  ✓ img_074_bd5d7495 (qwen): - **description**:
+该图展示了一张来自医学Meta分析教材的统计表格（标注为“表1...
+  ✓ img_109_54d6a2a5 (openai): 该截图展示的是Cochrane协作网官方软件Review 
+Manager（RevMan）中用于二分类...
+  ✓ img_110_69af30fe (openai): 该截图展示的是 Stata 软件中用于 Meta 分析的 metan
+宏程序专用数据导入对话框，专为...
+  ✓ img_075_aa038081 (qwen): - **description**:
+该图是一张用于展示 Meta 分析中亚组结构下效应量分布的森林...
+  ✓ img_111_a905f30b (openai): 该图片为 Stata 统计软件的用户界面截图，标题为“图 
+44.6 Stata——2×2 数据导入的...
+  ✓ img_076_9a506900 (qwen): ```json
+{
+"description": "该图展示了随机效应模型下真实效应量的后验分布，通...
+  ✓ img_112_18450c54 (openai): 该图（图 44.8）为 Stata 
+软件生成的高级分辨率森林图（forest plot），用于呈现 ...
+  Checkpoint saved after: describe_model_a
+  ✓ img_077_1190be3a (qwen): - **description**:
+图片包含两个水平条形图，分别对应图19.12和图19.13。
+...
+  ✓ img_078_a0ea6c12 (qwen): - **description**:
+该图是一张医学Meta分析中的森林图（Forest Plot）...
+  ✓ img_079_7c6c2bcd (qwen): - **description**:
+该图是一张森林图（Forest Plot），用于展示多项关于卡...
+  ✓ img_080_fdc4f47e (qwen): - **description**:
+这是一张散点图，横轴表示纬度（绝对值），范围从0到70；纵轴表...
+  ✓ img_081_46257dc3 (qwen): - **description**:
+本图为固定效应模型下的Meta回归分析示意图，用于展示协变量对...
+  ✓ img_082_b81ba6e6 (qwen): ```json
+{
+"description": "该图展示了一个剂量-效应关系的示意图，横轴表示效...
+  ✓ img_083_328e2194 (qwen): - **description**:
+这是一张森林图（forest plot），属于Meta分析中的...
+  ✓ img_084_22169df7 (qwen): - **description**:
+本图为随机效应模型下的Meta回归分析图，用于评估地理纬度对卡...
+  ✓ img_085_1057e336 (qwen): - **description**:
+这是一张Meta回归的数据可视化图，用于展示协变量（效应量大小...
+  ✓ img_086_0f47f06e (qwen): - **description**:
+该图展示了一组剂量-效应关系的散点图，横轴表示“效应量大小”，...
+  ✓ img_087_d714c337 (qwen): - **description**:
+该图是Meta回归分析中用于可视化协变量（纬度）对研究间变异解...
+  ✓ img_088_7c486dee (qwen): - **description**:
+该图是一张森林图（forest plot），用于展示5项独立的...
+  ✓ img_089_77bcba8c (qwen): ```json
+{
+"description": "这是一张统计功效曲线图，展示了在双侧显著性水平α...
+  ✓ img_090_b105043e (qwen): - **description**:
+这是一张用于Meta分析的检验效能（Power）与纳入研究数量...
+  ✓ img_091_8a2cd15a (qwen): - **description**:
+该图是一张数据折线图，用于展示在Meta分析中检验效能（Pow...
+  ✓ img_092_49bfef58 (qwen): - **description**:
+该图为一张用于评估发表偏倚的漏斗图，横轴表示相对风险（RR）的...
+  ✓ img_093_e1febcdb (qwen): ```json
+{
+"description": "这是一张用于评估发表偏倚的漏斗图，横轴表示对数尺...
+  ✓ img_094_c10093e2 (qwen): - **description**:
+图中包含两条平行的水平线段，位于一个横轴坐标系上，横轴范围从0...
+  ✓ img_095_013f0f4a (qwen): - **description**:
+该图是一张用于展示效应量及其95%置信区间的统计图表，类似于森...
+  ✓ img_096_2efbdcc6 (qwen): ```json
+{
+"description": "该图表旨在说明相同的p值可能对应不同的效应量和估...
+  ✓ img_097_da9401b5 (qwen): ```json
+{
+"description": "该图表旨在说明p值相同的情况下，不同研究的效应量...
+  ✓ img_098_d5e3fe26 (qwen): ```json
+{...
+  ✓ img_099_39cc4e96 (qwen): - **description**:
+该图是一张森林图（forest plot），用于展示三个独立研...
+  ✓ img_100_17b71385 (qwen): ```json
+{
+"description": "这是一张用于展示四个模拟研究（A、B、C、D）效...
+  ✓ img_101_12e6bdbc (qwen): ```json
+{
+"description": "这是一张Meta分析的森林图，用于展示多个独立研...
+  ✓ img_102_4a62981e (qwen): ```json
+{...
+  ✓ img_103_18e577b3 (qwen): - **description**:
+该图是一张森林图（Forest Plot），用于展示5个模拟随...
+  ✓ img_104_ed88d134 (qwen): ```json
+{
+"description": "这是一幅森林图（forest plot），用于可...
+  ✓ img_105_9840d284 (qwen): ```json
+{
+"description": "这是一张 Comprehensive Meta-...
+  ✓ img_106_b88471b7 (qwen): - **description**:
+这是一张CMA（Comprehensive Meta-Anal...
+  ✓ img_107_e9cacd58 (qwen): ```json
+{
+"description": "该图像展示了一张来自循证医学软件Comprehe...
+  ✓ img_108_2c7f6a2d (qwen): ```json
+{
+"description": "该图片展示的是Cochrane协作网官方Meta...
+  ✓ img_109_54d6a2a5 (qwen): - **description**:
+该图是Cochrane协作网官方推荐的系统评价软件RevMan...
+  ✓ img_110_69af30fe (qwen): ```json
+{
+"description": "该图像显示的是 Stata 软件中用于 Meta...
+  ✓ img_111_a905f30b (qwen): - **description**:
+该图片为 Stata 软件的用户界面截图，显示的是元分析（me...
+  ✓ img_112_18450c54 (qwen): - **description**:
+该图是一张用于Meta分析的森林图（forest plot），...
+  Checkpoint saved after: describe_model_b
+Pipeline interrupted. Checkpoint saved.
+Error: At key 'descriptions': Can receive only one value per step. Use an 
+Annotated key to handle multiple values.
+For troubleshooting, visit: 
+https://python.langchain.com/docs/troubleshooting/errors/INVALID_CONCURRENT_GRAP
+H_UPDATE
+Traceback (most recent call last):
+  File "/mnt/d/temp/proj/AutoKB-demo/autokb/cli.py", line 25, in _run_pipeline_with_result_display
+    result = run_pipeline(
+             ^^^^^^^^^^^^^
+  File "/mnt/d/temp/proj/AutoKB-demo/autokb/pipeline/graph.py", line 155, in run_pipeline
+    for event in compiled.stream(current_state, stream_mode="updates"):
+  File "/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/langgraph/pregel/main.py", line 2689, in stream
+    loop.after_tick()
+  File "/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/langgraph/pregel/_loop.py", line 523, in after_tick
+    self.updated_channels = apply_writes(
+                            ^^^^^^^^^^^^^
+  File "/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/langgraph/pregel/_algo.py", line 293, in apply_writes
+    if channels[chan].update(vals) and next_version is not None:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/temp/proj/AutoKB-demo/.venv/lib/python3.12/site-packages/langgraph/channels/last_value.py", line 64, in update
+    raise InvalidUpdateError(msg)
+langgraph.errors.InvalidUpdateError: At key 'descriptions': Can receive only one value per step. Use an Annotated key to handle multiple values.
+For troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_CONCURRENT_GRAPH_UPDATE

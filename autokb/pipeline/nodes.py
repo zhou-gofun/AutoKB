@@ -158,7 +158,8 @@ def _describe_with_model(state: PipelineState, slot: str) -> dict:
 
     console.print(f"\n[bold cyan]=== Layer 2: {slot} Description ===[/bold cyan]")
 
-    descriptions = dict(existing_descriptions)
+    descriptions: dict = dict(existing_descriptions)
+    new_descriptions: dict = {}  # Only the new entries from this node
     generator = None
     model_name = None
 
@@ -189,6 +190,11 @@ def _describe_with_model(state: PipelineState, slot: str) -> dict:
                 descriptions[img.image_id] = {}
             descriptions[img.image_id][model_name] = result
 
+            # Track in new_descriptions for the reducer merge
+            if img.image_id not in new_descriptions:
+                new_descriptions[img.image_id] = {}
+            new_descriptions[img.image_id][model_name] = result
+
             console.print(
                 f"  [green]✓[/green] {img.image_id} ({model_name}): "
                 f"{result.description[:50]}..."
@@ -203,7 +209,7 @@ def _describe_with_model(state: PipelineState, slot: str) -> dict:
         current_state["descriptions"] = descriptions
         _save_checkpoint(current_state, f"describe_{slot}", image_id=img.image_id)
 
-    return {"descriptions": descriptions}
+    return {"descriptions": new_descriptions}
 
 
 def node_arbitrate(state: PipelineState) -> dict:
@@ -216,6 +222,10 @@ def node_arbitrate(state: PipelineState) -> dict:
     console.print("\n[bold cyan]=== Layer 3: Arbitration ===[/bold cyan]")
 
     arbitration_results = dict(existing_arbitration)
+    new_arbitration_results = {}  # Only new entries from this node
+    new_processed = []
+    new_failed = []
+    new_needs_review = []
     processed_images = list(state.get("processed_images", []))
     failed_images = list(state.get("failed_images", []))
     needs_review = list(state.get("needs_review_images", []))
@@ -235,6 +245,7 @@ def node_arbitrate(state: PipelineState) -> dict:
 
         if not img_descriptions or not strategy:
             failed_images.append(img.image_id)
+            new_failed.append(img.image_id)
             continue
 
         try:
@@ -245,7 +256,9 @@ def node_arbitrate(state: PipelineState) -> dict:
                 result = quick_arbitrate(img_descriptions, strategy)
 
             arbitration_results[img.image_id] = result
+            new_arbitration_results[img.image_id] = result
             processed_images.append(img.image_id)
+            new_processed.append(img.image_id)
 
             status = "[green]✓[/green]" if not result.needs_human_review else "[yellow]⚠[/yellow]"
             console.print(
@@ -256,10 +269,12 @@ def node_arbitrate(state: PipelineState) -> dict:
 
             if result.needs_human_review:
                 needs_review.append(img.image_id)
+                new_needs_review.append(img.image_id)
 
         except Exception as e:
             console.print(f"  [red]✗[/red] {img.image_id}: {e}")
             failed_images.append(img.image_id)
+            new_failed.append(img.image_id)
 
         # Per-image checkpoint save
         current_state = dict(state)
@@ -270,10 +285,10 @@ def node_arbitrate(state: PipelineState) -> dict:
         _save_checkpoint(current_state, "arbitrate", image_id=img.image_id)
 
     return {
-        "arbitration_results": arbitration_results,
-        "processed_images": processed_images,
-        "failed_images": failed_images,
-        "needs_review_images": needs_review,
+        "arbitration_results": new_arbitration_results,
+        "processed_images": new_processed,
+        "failed_images": new_failed,
+        "needs_review_images": new_needs_review,
     }
 
 

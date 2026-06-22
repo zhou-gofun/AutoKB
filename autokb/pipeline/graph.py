@@ -19,12 +19,27 @@ from autokb.pipeline.nodes import (
     node_parse_markdown,
     set_checkpoint_context,
 )
-from autokb.pipeline.state import PipelineState
+from autokb.pipeline.state import PipelineState, merge_dicts, extend_list
 
 if TYPE_CHECKING:
     from autokb.checkpoint.manager import CheckpointManager
 
 console = Console()
+
+# Keys that use reducers in PipelineState
+_DICT_KEYS = {"strategies", "descriptions", "arbitration_results"}
+_LIST_KEYS = {"processed_images", "failed_images", "needs_review_images", "errors"}
+
+
+def _apply_state_update(current_state: dict, node_output: dict) -> None:
+    """Apply a node's output to the current state, respecting reducers."""
+    for key, value in node_output.items():
+        if key in _DICT_KEYS and key in current_state:
+            current_state[key] = merge_dicts(current_state[key], value)
+        elif key in _LIST_KEYS and key in current_state:
+            current_state[key] = extend_list(current_state[key], value)
+        else:
+            current_state[key] = value
 
 
 def should_continue(state: PipelineState) -> str:
@@ -154,8 +169,8 @@ def run_pipeline(
     try:
         for event in compiled.stream(current_state, stream_mode="updates"):
             for node_name, node_output in event.items():
-                # Merge node output into current state
-                current_state.update(node_output)
+                # Merge node output into current state using reducers
+                _apply_state_update(current_state, node_output)
 
                 # Save per-node checkpoint
                 if checkpoint_manager and checkpoint_id:
